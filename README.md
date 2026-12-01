@@ -31,7 +31,7 @@ A simple text-sharing application that allows users to create text pastes and sh
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/jeevanjyothibellana/Pastebin-lite.git
    ```
 
 2. Navigate to the project directory:
