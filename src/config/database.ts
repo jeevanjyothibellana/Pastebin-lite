@@ -15,6 +15,7 @@ export async function testDatabaseConnection() {
     console.log("Database time:", result.rows[0].now);
   } catch (error) {
     console.error("Database connection failed:", error);
+    throw error;
   }
 }
 

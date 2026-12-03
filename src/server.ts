@@ -5,13 +5,13 @@ import { createPastesTable, testDatabaseConnection } from "./config/database";
 
 const PORT = process.env.PORT || 3000;
 
-async function startserver() {
+async function startServer() {
   try{
     await testDatabaseConnection();
     await createPastesTable();
 
     app.listen(PORT, () =>{
-      console.log('Server is running on port ${PORT}');
+      console.log(`Server is running on port ${PORT}`);
     });
   }catch (error){
     console.error("Server startup failed:", error);
@@ -19,4 +19,4 @@ async function startserver() {
   }
 }
 
-startserver();
+startServer();
